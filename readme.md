@@ -125,7 +125,7 @@ A database-backed student management application with authentication, role-based
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=satyaprime1&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity"/>
+<img width="100%" src="https://ghchart.rshah.org/4F46E5/satyaprime1" alt="GitHub contribution activity"/>
 
 </div>
 
