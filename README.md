@@ -65,9 +65,14 @@ Next.js · React · TypeScript · Supabase · Telegram · Hindsight
 
 ---
 
+## 🧊 3D Contribution Graph
+
+![3D Contribution Graph](./profile-3d-contrib/profile-night-rainbow.svg)
+
 ## 📊 GitHub Activity
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=satyaprime1&show_icons=true&hide_border=true&rank_icon=github)
+![GitHub Streak](https://streak-stats.demolab.com?user=satyaprime1&hide_border=true)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=satyaprime1&layout=compact&hide_border=true)
 
 ---
