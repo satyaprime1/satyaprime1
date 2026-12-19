@@ -80,6 +80,7 @@ Next.js · React · TypeScript · Supabase · Telegram · Hindsight
 ## 🤝 Connect
 
 - GitHub: [@satyaprime1](https://github.com/satyaprime1)
-- LinkedIn: [Connect with me](https://www.linkedin.com/)
+- LinkedIn: [Satya Harsha Yadavalli](https://www.linkedin.com/in/satya-harsha-yadavalli/)
+- Portfolio: [Satya's Digital Universe](https://satya-digital-universe-git-3d-universe-hexo-elite.vercel.app/)
 
 *Always learning, building, and improving — one project at a time.*
