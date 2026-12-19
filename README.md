@@ -3,9 +3,10 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B12,45:111827,100:312E81&height=220&section=header&text=YADAVALLI%20SATYA%20HARSHA&fontSize=38&fontColor=F8FAFC&fontAlignY=38&desc=FULL-STACK%20%2B%20AI%20ENGINEER&descSize=16&descColor=A5B4FC&descAlignY=60&animation=fadeIn" alt="Yadavalli Satya Harsha — Full-Stack and AI Engineer" />
 </div>
 
-# Hi, I'm Satya Harsha 👋
-
-### CSE Student | Full-Stack Developer | AI/ML Builder
+<!-- Animated typing text -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1300&color=A5B4FC&center=true&vCenter=true&width=760&lines=Full-Stack+Developer;AI+Engineer;Building+AI-Powered+Products;Turning+Ideas+Into+Reality" alt="Animated typing introduction" />
+</div>
 
 I build practical software at the intersection of full-stack development, AI, and automation. I enjoy turning ideas into working products, exploring new technologies, and building with teams through hackathons.
 
