@@ -3,10 +3,14 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B12,45:111827,100:312E81&height=220&section=header&text=YADAVALLI%20SATYA%20HARSHA&fontSize=38&fontColor=F8FAFC&fontAlignY=38&desc=FULL-STACK%20%2B%20AI%20ENGINEER&descSize=16&descColor=A5B4FC&descAlignY=60&animation=fadeIn" alt="Yadavalli Satya Harsha — Full-Stack and AI Engineer" />
 </div>
 
+<br/>
+
 <!-- Animated typing text -->
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1300&color=A5B4FC&center=true&vCenter=true&width=760&lines=Full-Stack+Developer;AI+Engineer;Building+AI-Powered+Products;Turning+Ideas+Into+Reality" alt="Animated typing introduction" />
 </div>
+
+<br/>
 
 I build practical software at the intersection of full-stack development, AI, and automation. I enjoy turning ideas into working products, exploring new technologies, and building with teams through hackathons.
 
@@ -69,17 +73,33 @@ Next.js · React · TypeScript · Supabase · Telegram · Hindsight
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
+<br/>
+<br/>
+
 ---
 
 ## 🧊 3D Contribution Graph
 
-![3D Contribution Graph](./profile-3d-contrib/profile-night-rainbow.svg)
+<div align="center">
+  <img src="./profile-3d-contrib/profile-green-animate.svg" alt="Animated 3D GitHub contribution graph" width="100%" />
+</div>
+
+<br/>
+<br/>
 
 ## 📊 GitHub Activity
 
+<div align="center">
+
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=satyaprime1&show_icons=true&hide_border=true&rank_icon=github)
+
 ![GitHub Streak](https://streak-stats.demolab.com?user=satyaprime1&hide_border=true)
+
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=satyaprime1&layout=compact&hide_border=true)
+
+</div>
+
+<br/>
 
 ---
 
