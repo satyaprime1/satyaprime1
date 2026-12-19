@@ -1,0 +1,80 @@
+# Hi, I'm Satya Harsha 👋
+
+### CSE Student | Full-Stack Developer | AI/ML Builder
+
+I build practical software at the intersection of full-stack development, AI, and automation. I enjoy turning ideas into working products, exploring new technologies, and building with teams through hackathons.
+
+- 🔭 Building AI-powered applications and full-stack products
+- 🌱 Learning the MERN stack, backend engineering, and applied AI
+- 🤝 Interested in SDE internships, open-source collaboration, and hackathons
+
+---
+
+## 🚀 Featured Projects
+
+### 1. [Hindsight Web Agent](https://github.com/satyaprime1/hindsight-web-agent)
+**Autonomous AI Website Builder with Reflection and Self-Healing**
+
+A voice- and text-driven website builder that uses a multi-agent workflow to generate websites, review the output, and improve it through a self-healing loop. Hindsight memory helps retain useful preferences, corrections, and lessons across sessions.
+
+Python · AI Agents · Hindsight · FastAPI · Web Speech API
+
+### 2. [WasteWiseAI](https://github.com/satyaprime1/Waste-wise-AI)
+**Predictive Waste Collection and Route Optimization**
+
+An intelligent waste-management system that forecasts smart-bin fill levels and optimizes collection routes. It combines simulated IoT telemetry, machine learning, and capacitated vehicle routing to support more efficient municipal collection.
+
+Python · FastAPI · scikit-learn · NetworkX · OR-Tools · Streamlit
+
+### 3. [Campus Mind AI](https://github.com/satyaprime1/Campus-Mind-Ai)
+**AI-Powered Campus Platform**
+
+A campus-focused project built to make student workflows and access to information smarter and more convenient.
+
+AI · Full Stack · Web Development
+
+### 4. [Disaster Management](https://github.com/satyaprime1/Disaster-management)
+**Multi-Hazard Disaster Monitoring and Response Platform**
+
+A disaster-management project focused on bringing hazard intelligence and response workflows into one platform.
+
+Python · Flask · React · Machine Learning · Geospatial
+
+### 5. [Hexo Elite Commerce](https://github.com/satyaprime1/Commerce_final-project)
+**Multi-Tenant Commerce Platform for Telegram**
+
+A commerce platform with owner and reseller workflows, Telegram storefronts, payment integrations, order fulfilment, and buyer memory.
+
+Next.js · React · TypeScript · Supabase · Telegram · Hindsight
+
+---
+
+## 🧰 Tech Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+
+**Frontend & Backend**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+
+**Tools & Platforms**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+---
+
+## 📊 GitHub Activity
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=satyaprime1&show_icons=true&hide_border=true&rank_icon=github)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=satyaprime1&layout=compact&hide_border=true)
+
+---
+
+## 🤝 Connect
+
+- GitHub: [@satyaprime1](https://github.com/satyaprime1)
+- LinkedIn: [Connect with me](https://www.linkedin.com/)
+
+*Always learning, building, and improving — one project at a time.*
