@@ -1,3 +1,8 @@
+<!-- Animated profile banner -->
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B12,45:111827,100:312E81&height=220&section=header&text=YADAVALLI%20SATYA%20HARSHA&fontSize=38&fontColor=F8FAFC&fontAlignY=38&desc=FULL-STACK%20%2B%20AI%20ENGINEER&descSize=16&descColor=A5B4FC&descAlignY=60&animation=fadeIn" alt="Yadavalli Satya Harsha — Full-Stack and AI Engineer" />
+</div>
+
 # Hi, I'm Satya Harsha 👋
 
 ### CSE Student | Full-Stack Developer | AI/ML Builder
