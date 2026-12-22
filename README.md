@@ -10,6 +10,8 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1300&color=A5B4FC&center=true&vCenter=true&width=760&lines=Full-Stack+Developer;AI+Engineer;Building+AI-Powered+Products;Turning+Ideas+Into+Reality" alt="Animated typing introduction" />
 </div>
 
+
+
 <br/>
 
 I build practical software at the intersection of full-stack development, AI, and automation. I enjoy turning ideas into working products, exploring new technologies, and building with teams through hackathons.
