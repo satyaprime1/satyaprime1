@@ -1,114 +1,134 @@
-<!-- Animated profile banner -->
+<!-- Profile banner -->
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B12,45:111827,100:312E81&height=220&section=header&text=YADAVALLI%20SATYA%20HARSHA&fontSize=38&fontColor=F8FAFC&fontAlignY=38&desc=FULL-STACK%20%2B%20AI%20ENGINEER&descSize=16&descColor=A5B4FC&descAlignY=60&animation=fadeIn" alt="Yadavalli Satya Harsha — Full-Stack and AI Engineer" />
 </div>
-  
-<br/>
 
-<!-- Animated typing text -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1300&color=A5B4FC&center=true&vCenter=true&width=760&lines=Full-Stack+Developer;AI+Engineer;Building+AI-Powered+Products;Turning+Ideas+Into+Reality" alt="Animated typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1300&color=A5B4FC&center=true&vCenter=true&width=760&lines=Building+Full-Stack+Products;Exploring+Applied+AI+%26+Automation;Turning+Ideas+Into+Working+Software;Learning+by+Building+and+Shipping" alt="Animated introduction" />
 </div>
 
-
-
-<br/>
-
-I build practical software at the intersection of full-stack development, AI, and automation. I enjoy turning ideas into working products, exploring new technologies, and building with teams through hackathons.
-
-- 🔭 Building AI-powered applications and full-stack products
-- 🌱 Learning the MERN stack, backend engineering, and applied AI
-- 🤝 Interested in SDE internships, open-source collaboration, and hackathons
+<p align="center">
+  <a href="https://satya-digital-universe-git-3d-universe-hexo-elite.vercel.app/">Portfolio</a> •
+  <a href="https://www.linkedin.com/in/satya-harsha-yadavalli/">LinkedIn</a>
+</p>
 
 ---
 
-## 🚀 Featured Projects
+## About
 
-### 1. [Hindsight Web Agent](https://github.com/satyaprime1/hindsight-web-agent)
-**Autonomous AI Website Builder with Reflection and Self-Healing**
+I’m a Computer Science undergraduate interested in building useful software across full-stack development, AI, and automation. I enjoy taking ideas from problem definition to working prototypes, collaborating with teams, and learning by shipping projects.
 
-A voice- and text-driven website builder that uses a multi-agent workflow to generate websites, review the output, and improve it through a self-healing loop. Hindsight memory helps retain useful preferences, corrections, and lessons across sessions.
+- Building full-stack applications and AI-powered tools
+- Exploring the MERN stack, backend engineering, and applied AI
+- Participating in hackathons and collaborative projects
+- Open to software development internships and open-source collaboration
 
-Python · AI Agents · Hindsight · FastAPI · Web Speech API
+## Education
 
-### 2. [WasteWiseAI](https://github.com/satyaprime1/Waste-wise-AI)
-**Predictive Waste Collection and Route Optimization**
+**B.Tech — Computer Science and Engineering**  
+IARE · 2025 – Present  
+CGPA: **8.34**
 
-An intelligent waste-management system that forecasts smart-bin fill levels and optimizes collection routes. It combines simulated IoT telemetry, machine learning, and capacitated vehicle routing to support more efficient municipal collection.
+---
 
-Python · FastAPI · scikit-learn · NetworkX · OR-Tools · Streamlit
+## Featured Projects
 
-### 3. [Campus Mind AI](https://github.com/satyaprime1/Campus-Mind-Ai)
-**AI-Powered Campus Platform**
+### [Hindsight Web Agent](https://github.com/satyaprime1/hindsight-web-agent)
+**AI-assisted website builder with reflection and self-healing**
 
-A campus-focused project built to make student workflows and access to information smarter and more convenient.
+A voice- and text-driven website builder designed around a multi-agent workflow: understand a request, create a build plan, generate the application, review the result, and repair issues. Hindsight memory is used to retain useful preferences and lessons across sessions.
 
-AI · Full Stack · Web Development
+Python · AI Agents · FastAPI · Hindsight · React
 
-### 4. [Disaster Management](https://github.com/satyaprime1/Disaster-management)
-**Multi-Hazard Disaster Monitoring and Response Platform**
+### [VEYRiX — Disaster Management](https://github.com/satyaprime1/Disaster-management)
+**Multi-hazard intelligence and disaster response platform**
 
-A disaster-management project focused on bringing hazard intelligence and response workflows into one platform.
+A platform concept focused on hazard monitoring, risk prediction, and response support for disaster-prone regions.
 
 Python · Flask · React · Machine Learning · Geospatial
 
-### 5. [Hexo Elite Commerce](https://github.com/satyaprime1/Commerce_final-project)
-**Multi-Tenant Commerce Platform for Telegram**
+### [WasteWiseAI](https://github.com/satyaprime1/Waste-wise-AI)
+**Predictive waste collection and route optimization**
 
-A commerce platform with owner and reseller workflows, Telegram storefronts, payment integrations, order fulfilment, and buyer memory.
+Uses smart-bin fill-level forecasting and route optimization concepts to support more efficient waste collection.
 
-Next.js · React · TypeScript · Supabase · Telegram · Hindsight
+Python · FastAPI · scikit-learn · NetworkX · OR-Tools
+
+### [Campus Mind AI](https://github.com/satyaprime1/Campus-Mind-Ai)
+**AI-powered campus platform**
+
+A campus-focused project exploring smarter student workflows and easier access to information.
+
+AI · Full Stack · Web Development
+
+### [Hexo Elite Commerce](https://github.com/satyaprime1/Commerce_final-project)
+**Commerce platform with reseller and storefront workflows**
+
+A commerce project exploring owner and reseller workflows, storefronts, payments, order fulfilment, and buyer memory.
+
+Next.js · React · TypeScript · Supabase · Telegram
+
+### [E-commerce Web Application](https://github.com/satyaprime1/ecommerce-web-application)
+**E-commerce application**
+
+A web application project focused on core online shopping experiences and full-stack development.
+
+Web Development · JavaScript
 
 ---
 
-## 🧰 Tech Stack
+## Tech Stack
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
 **Frontend & Backend**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
-**Tools & Platforms**
+**Databases & Tools**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-<br/>
-<br/>
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
 ---
 
-## 🧊 3D Contribution Graph
+## 3D Contribution Graph
 
 <div align="center">
   <img src="./profile-3d-contrib/profile-green-animate.svg" alt="Animated 3D GitHub contribution graph" width="100%" />
 </div>
 
-<br/>
-<br/>
+---
 
-## 📊 GitHub Activity
+## GitHub Activity
 
 <div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=satyaprime1&show_icons=true&hide_border=true&rank_icon=github)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=satyaprime1&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=satyaprime1&layout=compact&hide_border=true)
-
+  <img src="https://github-readme-stats.vercel.app/api?username=satyaprime1&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub stats" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=satyaprime1&hide_border=true" alt="GitHub streak" />
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=satyaprime1&layout=compact&hide_border=true" alt="Top languages" />
 </div>
-
-<br/>
 
 ---
 
-## 🤝 Connect
+## Connect
 
-- GitHub: [@satyaprime1](https://github.com/satyaprime1)
-- LinkedIn: [Satya Harsha Yadavalli](https://www.linkedin.com/in/satya-harsha-yadavalli/)
-- Portfolio: [Satya's Digital Universe](https://satya-digital-universe-git-3d-universe-hexo-elite.vercel.app/)
+- **GitHub:** [@satyaprime1](https://github.com/satyaprime1)
+- **LinkedIn:** [Satya Harsha Yadavalli](https://www.linkedin.com/in/satya-harsha-yadavalli/)
+- **Portfolio:** [Satya's Digital Universe](https://satya-digital-universe-git-3d-universe-hexo-elite.vercel.app/)
 
-*Always learning, building, and improving — one project at a time.*
+<p align="center"><i>Build. Learn. Improve. Repeat.</i></p>
