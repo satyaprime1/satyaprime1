@@ -14,6 +14,7 @@
 
 ---
 
+
 ## About
 
 I’m a Computer Science undergraduate interested in building useful software across full-stack development, AI, and automation. I enjoy taking ideas from problem definition to working prototypes, collaborating with teams, and learning by shipping projects.
